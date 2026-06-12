@@ -1,7 +1,8 @@
 
 # 🚀 Geek Store - Full Stack Project (Frontend, Backend & Database)
 🚀 Demonstração
-O projeto está hospedado e pode ser acessado diretamente pelo navegador através do link: 
+O projeto está hospedado e pode ser acessado diretamente pelo navegador através do link: https://geekfront-a6a9n753k-kevintav2025s-projects.vercel.app/
+
 Este projeto consiste no desenvolvimento de uma plataforma de e-commerce completa voltada para o público Geek (venda de camisetas, action figures, consoles retrô, etc.). Como estou iniciando na minha jornada na programação, este projeto representa um marco importante na consolidação de conceitos Full Stack, unindo uma interface dinâmica, uma API estruturada e persistência de dados.
 
 ---
