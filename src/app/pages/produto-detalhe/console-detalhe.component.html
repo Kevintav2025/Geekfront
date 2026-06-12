@@ -1,0 +1,79 @@
+<div class="container-produto">
+
+  <div class="grid-produto">
+
+   
+
+    <div class="bloco-imagem">
+
+      <img src="assets/console.jpg" alt="Console Retro" class="imagem-principal">
+
+    </div>
+
+    <div class="bloco-info">
+
+      <button routerLink="/" style="background: none; border: none; color: #a855f7; font-weight: bold; cursor: pointer; padding: 0; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; font-size: 15px; text-transform: uppercase;">
+
+        ⬅ Voltar para a Loja
+
+      </button>
+
+      <span class="categoria-tag">Gaming Classic</span>
+
+      <h1 class="titulo-produto">Console Retro - 10.000 Jogos</h1>
+
+      <p class="descricao-curta">
+
+        Relembre os melhores momentos da sua infância! Este console vem acompanhado de dois comandos sem fios e mais de 10.000 jogos clássicos instalados e prontos para jogar na sua TV via HDMI.
+
+      </p>
+
+      <div class="bloco-preco">
+
+        <div class="preco-atual">
+
+          <span class="cifrao">R$</span>
+          <span class="valor">299</span>
+          <span class="centavos">,90</span>
+
+        </div>
+
+      </div>
+
+      <button class="btn-comprar" (click)="adicionarAoCarrinho()">
+
+        Adicionar ao Carrinho ({{ quantidadeCarrinho }})
+
+      </button>
+
+      <div class="especificacoes">
+        <h3>Informações Técnicas</h3>
+        <table>
+
+          <tr>
+
+            <td><strong>Conexão:</strong></td>
+            <td>HDMI (Plug and Play)</td>
+          </tr>
+          <tr>
+            <td><strong>Comandos:</strong></td>
+            <td>2 Comandos Sem Fio (Wireless)</td>
+
+          </tr>
+
+          <tr>
+
+            <td><strong>Jogos Inclusos:</strong></td>
+            <td>Snes, Mega Drive, Arcade, PS1 e mais</td>
+
+          </tr>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

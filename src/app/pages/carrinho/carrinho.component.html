@@ -1,0 +1,71 @@
+<div class="container-carrinho">
+  <h1 class="titulo-pagina">Seu Carrinho de Compras</h1>
+
+  <div class="grid-carrinho">
+    
+    <div class="lista-itens">
+      
+      <div *ngIf="itens.length > 0; else carrinhoVazio">
+        <div class="card-item" *ngFor="let item of itens">
+          <img [src]="item.imagem" [alt]="item.nome" class="item-foto">
+          
+          <div class="item-detalhes">
+            <h3>{{ item.nome }}</h3>
+            <span class="item-preco-uni">R$ {{ item.preco | number:'1.2-2' }}</span>
+          </div>
+          
+          <div class="item-quantidade">
+            <button class="btn-qtd" (click)="diminuirQtd(item)">-</button>
+            <input type="text" [value]="item.quantidade" class="input-qtd" readonly>
+            <button class="btn-qtd" (click)="aumentarQtd(item)">+</button>
+          </div>
+          
+          <div class="item-subtotal">
+            R$ {{ (item.preco * item.quantidade) | number:'1.2-2' }}
+          </div>
+          
+          <button class="btn-remover" (click)="removerItem(item)">Remover</button>
+        </div>
+      </div>
+
+      <ng-template #carrinhoVazio>
+        <div class="card-item">
+          <p>Seu carrinho está vazio! 🛒</p>
+        </div>
+      </ng-template>
+
+    </div>
+
+    <div class="resumo-pedido">
+      <h2>Resumo da Compra</h2>
+      
+      <div class="linha-resumo">
+        <span>Subtotal</span>
+        <span>R$ {{ obterSubtotalGeral() | number:'1.2-2' }}</span>
+      </div>
+
+      <div class="linha-resumo" *ngIf="freteCalculado">
+        <span>Frete</span>
+        <span>R$ {{ valorFrete | number:'1.2-2' }}</span>
+      </div>
+      
+      <div class="bloco-frete">
+        <label for="cep">Calcular Frete</label>
+        <div class="campo-cep">
+          <input type="text" id="cep" placeholder="00000-000" [(ngModel)]="cepDigitado">
+          <button class="btn-cep" (click)="calcularFrete()">OK</button>
+        </div>
+      </div>
+
+      <div class="linha-resumo total">
+        <span>Total</span>
+        <span class="valor-total">R$ {{ obterTotalGeral() | number:'1.2-2' }}</span>
+      </div>
+
+      <button class="btn-checkout" (click)="finalizarCompra()">Finalizar Pedido</button>
+      
+      <a routerLink="/" class="continuar-comprando">Continuar Comprando</a>
+    </div>
+
+  </div>
+</div>

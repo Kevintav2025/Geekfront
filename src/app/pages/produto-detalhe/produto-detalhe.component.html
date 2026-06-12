@@ -1,0 +1,46 @@
+<div class="container-produto">
+  <div class="grid-produto">
+
+    <div class="bloco-imagem">
+  <img [src]="produto?.id === 1 ? 'assets/camiseta.jpg' : produto?.id === 2 ? 'assets/yodo.jpg' : 'assets/console.jpg'" [alt]="produto?.nome" class="imagem-principal">
+    </div>
+    <div class="bloco-info">
+      <button routerLink="/" style="background: none; border: none; color: #a855f7; font-weight: bold; cursor: pointer; padding: 0; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; font-size: 15px; text-transform: uppercase;">
+        ⬅ Voltar para a Loja
+      </button>
+
+      <span class="categoria-tag">Geek Store</span>
+
+      <h1 class="titulo-produto">{{ produto?.nome }}</h1>
+      
+      <p class="descricao-curta">
+        {{ produto?.descricao }}
+      </p>
+
+      <div class="bloco-preco">
+        <div class="preco-atual">
+          <span class="valor">{{ produto?.preco | currency:'BRL':'symbol':'1.2-2' }}</span>
+        </div>
+      </div>
+
+      <button class="btn-comprar" (click)="adicionarAoCarrinho()">
+        Adicionar ao Carrinho ({{ quantidadeCarrinho }})
+      </button>
+
+      <div class="especificacoes">
+        <h3>Informações Técnicas</h3>
+        <table>
+          <tr>
+            <td><strong>Disponibilidade:</strong></td>
+            <td>Imediata</td>
+          </tr>
+          <tr>
+            <td><strong>Garantia:</strong></td>
+            <td>3 Meses</td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div>

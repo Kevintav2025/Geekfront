@@ -1,0 +1,178 @@
+/* Container Principal (Centraliza a página e dá um espaçamento seguro nas bordas) */
+.container-produto {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+}
+
+/* Grid que divide a Imagem das Informações */
+.grid-produto {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Divide a tela exatamente no meio (50% / 50%) */
+  gap: 50px; /* Dá um espaço elegante entre a imagem e os textos */
+  align-items: start;
+}
+
+/* Bloco da Imagem */
+.bloco-imagem {
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* 🚀 ATUALIZADO: Agora com max-width: 450px para a foto da camisa ficar bem maior e destacada! */
+.imagem-principal {
+  width: 100%;
+  max-width: 450px; 
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Bloco de Informações */
+.bloco-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tag de Categoria */
+.categoria-tag {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a855f7; /* Roxo moderno */
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+/* Título do Produto */
+.titulo-produto {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1e1b4b; /* Azul escuro quase preto para contraste */
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+/* Descrição Curta */
+.descricao-curta {
+  font-size: 1rem;
+  color: #64748b; /* Cinza suave de leitura confortável */
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Bloco de Preços */
+.bloco-preco {
+  margin-bottom: 24px;
+}
+
+.preco-antigo {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  text-decoration: line-through; /* Risca o preço antigo */
+  display: block;
+  margin-bottom: 4px;
+}
+
+.preco-atual {
+  display: flex;
+  align-items: flex-start;
+  color: #06b6d4; /* Ciano vibrante que você escolheu */
+  font-weight: 800;
+}
+
+.cifrao {
+  font-size: 1.2rem;
+  margin-right: 4px;
+  margin-top: 6px;
+}
+
+.valor {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.centavos {
+  font-size: 1.2rem;
+  margin-top: 6px;
+}
+
+/* Botão de Compra */
+.btn-comprar {
+  background-color: #a855f7; /* Roxo principal */
+  color: #ffffff; /* Texto em branco para 100% de leitura */
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 32px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 350px; /* Não deixa o botão esticar demais */
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(168, 85, 247, 0.4);
+  margin-bottom: 40px;
+}
+
+/* Efeito ao passar o mouse no botão */
+.btn-comprar:hover {
+  background-color: #9333ea; /* Roxo um pouco mais escuro */
+  transform: translateY(-2px); /* Sobe de leve o botão */
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+}
+
+.btn-comprar:active {
+  transform: translateY(0);
+}
+
+/* Seção de Especificações Técnicas */
+.especificacoes h3 {
+  font-size: 1.1rem;
+  color: #1e1b4b;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.especificacoes table {
+  width: 100%;
+  max-width: 450px;
+  border-collapse: collapse;
+}
+
+.especificacoes td {
+  padding: 8px 0;
+  font-size: 0.95rem;
+}
+
+.especificacoes td:first-child {
+  color: #64748b;
+  width: 35%;
+}
+
+.especificacoes td:last-child {
+  color: #333333;
+}
+
+/* Responsividade (Para ficar bonito no celular também) */
+@media (max-width: 768px) {
+  .grid-produto {
+    grid-template-columns: 1fr; /* Vira uma coluna única */
+    gap: 30px;
+  }
+  
+  .titulo-produto {
+    font-size: 1.8rem;
+  }
+  
+  .btn-comprar {
+    max-width: 100%; /* Botão ocupa a largura toda no celular */
+  }
+}

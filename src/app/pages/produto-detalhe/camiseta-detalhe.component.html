@@ -1,0 +1,52 @@
+<div class="container-produto">
+  <div class="grid-produto">
+    
+    <div class="bloco-imagem" style="display: flex; justify-content: center; align-items: center; width: 100%; height: 100%; min-height: 400px;">
+      <img src="assets/camiseta.jpg" alt="Camiseta Star Wars" class="imagem-principal" style="width: 100%; height: 100%; max-height: 450px; object-fit: contain;">
+    </div>
+
+    <div class="bloco-info">
+      <button routerLink="/" style="background: none; border: none; color: #a855f7; font-weight: bold; cursor: pointer; padding: 0; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; font-size: 15px; text-transform: uppercase;">
+        ⬅ Voltar para a Loja
+      </button>
+
+      <span class="categoria-tag">Vestuário Geek</span>
+      <h1 class="titulo-produto">Camiseta Star Wars - Minimalista</h1>
+      
+      <p class="descricao-curta">
+        Camiseta 100% algodão de alta qualidade com estampa minimalista do universo Star Wars. Confortável, estilosa e perfeita para o uso diário ou para presentear aquele seu amigo fã da saga.
+      </p>
+
+      <div class="bloco-preco">
+        <div class="preco-atual">
+          <span class="cifrao">R$</span>
+          <span class="valor">89</span>
+          <span class="centavos">,90</span>
+        </div>
+      </div>
+
+      <button class="btn-comprar" (click)="adicionarAoCarrinho()">
+        Adicionar ao Carrinho ({{ quantidadeCarrinho }})
+      </button>
+
+      <div class="especificacoes">
+        <h3>Informações Técnicas</h3>
+        <table>
+          <tr>
+            <td><strong>Material:</strong></td>
+            <td>100% Algodão Fio 30.1</td>
+          </tr>
+          <tr>
+            <td><strong>Tamanhos:</strong></td>
+            <td>P, M, G, GG</td>
+          </tr>
+          <tr>
+            <td><strong>Estampa:</strong></td>
+            <td>Silk Screen de alta durabilidade</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,25 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>🎮 Geek Store</h2>
+    <p>Faça login para salvar seus itens no carrinho</p>
+
+    <form (ngSubmit)="fazerLogin()">
+      <div class="input-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" [(ngModel)]="email" placeholder="seuemail@geek.com">
+      </div>
+
+      <div class="input-group">
+        <label for="password">Senha</label>
+        <input type="password" id="password" name="senha" [(ngModel)]="senha" placeholder="••••••••">
+      </div>
+
+      <button type="submit" class="login-btn">Entrar</button>
+    </form>
+
+    <div class="login-footer">
+      <a href="#">Esqueceu a senha?</a>
+    <p>Não tem conta? <a routerLink="/cadastro">Cadastre-se</a></p>
+    </div>
+  </div>
+</div>
